@@ -94,6 +94,9 @@ Put your own `ph1.jpg` and `vd1.mp4` in a `data` folder first.
 ### Image basics
 `image_processing.py` loads a photo, prints its size, changes BGR to RGB, resizes it, crops the middle and turns it into a tensor.
 ![Image processing output](sample_outputs/image_processing.png)
+![Original](sample_outputs/ph1_original.png)
+![Resized](sample_outputs/ph1_resized.png)
+![Cropped](sample_outputs/ph1_cropped.png)
 
 ### What I added
 - 20% extra space around each face
